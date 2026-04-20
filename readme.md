@@ -4,7 +4,7 @@
 
 **Day 20 / 30 - April Vibe Coding Challenge**
 
-## 🔗 [Live Demo](#)
+## 🔗 [Live Demo](https://wander-jump-game.vercel.app/)
 
 **Wander** is an elegant, highly-polished 2D endless runner inspired by the classic Chrome Dinosaur game. It drops aggressive styling in favor of organic shapes, clean beige linens, soft typography, and buttery-smooth React-driven SVG physics. 
 
