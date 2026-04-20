@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased min-h-screen bg-[#FDFBF7] text-[#2D332F] m-0 overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .organic-shadow {
+    box-shadow: 0 10px 40px -10px rgba(45, 51, 47, 0.08), 0 1px 3px rgba(45, 51, 47, 0.04);
+  }
+}
